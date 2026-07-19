@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: Syndicator335
+## Notes: Datenschicht: Inventar-Tracking aller Charaktere, Suche, Tooltips | WoW 3.3.5a / Ascension
+## Author: Claude
+## Version: 1.0.0
+## SavedVariables: Syndicator335Data
+
+Core.lua
+Tracking.lua
+Search.lua
+Tooltips.lua

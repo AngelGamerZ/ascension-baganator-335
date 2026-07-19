@@ -1,0 +1,15 @@
+## Interface: 30300
+## Title: Baganator335
+## Notes: Taschen/Bank/Gildenbank in Kategorien- oder Einzelansicht | WoW 3.3.5a / Ascension
+## Author: Claude
+## Version: 1.0.0
+## RequiredDeps: Syndicator335
+## SavedVariables: Baganator335Config
+
+Core.lua
+Categories.lua
+Views.lua
+GuildBank.lua
+Sorting.lua
+Transfers.lua
+Options.lua
